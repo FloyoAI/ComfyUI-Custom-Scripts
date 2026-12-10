@@ -190,11 +190,9 @@ class SaveText(TextFileNode):
 
 
 NODE_CLASS_MAPPINGS = {
-    "LoadText|pysssss": LoadText,
     "SaveText|pysssss": SaveText,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "LoadText|pysssss": "Load Text 🐍",
     "SaveText|pysssss": "Save Text 🐍",
 }
